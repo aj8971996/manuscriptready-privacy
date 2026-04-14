@@ -4,7 +4,7 @@ title: ManuscriptReady Privacy Policy
 
 # ManuscriptReady — Privacy Policy
 
-**Last updated:** April 13, 2026
+**Last updated:** April 14, 2026
 
 ManuscriptReady is an Android application that helps writers prepare short-story and novel manuscripts for submission. This policy explains what data the app handles and what it does not.
 
@@ -34,7 +34,7 @@ When you export a formatted manuscript, the app generates a file on your device 
 
 ## How manuscripts are parsed
 
-ManuscriptReady uses the open-source [`mammoth`](https://www.npmjs.com/package/mammoth) library to parse `.docx` files into structured document data. Parsing happens entirely on your device. The app does not execute macros, scripts, or any embedded active content from the documents you import.
+ManuscriptReady parses `.docx` files on your device using the open-source [`fflate`](https://www.npmjs.com/package/fflate) library for archive reading, combined with ManuscriptReady's own logic for converting Office Open XML into the app's internal document structure. All parsing happens locally; the file and its contents never leave your device. The app does not execute macros, scripts, or any embedded active content from the documents you import.
 
 ## Children's privacy
 
